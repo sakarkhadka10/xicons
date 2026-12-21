@@ -57,7 +57,7 @@
     "test": "node --import tsx --test test/*.test.ts"
   },
   "devDependencies": {
-    "tsx": "^4.20.6"
+    "tsx": "^4.23.16"
   },
   "engines": {
     "node": ">=22.0.0"
